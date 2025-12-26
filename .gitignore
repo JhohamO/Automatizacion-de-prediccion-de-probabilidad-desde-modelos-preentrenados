@@ -1,0 +1,16 @@
+# Carpetas confidenciales
+data/*
+models/*
+outputs/*
+
+# Mantener placeholders
+!data/.gitkeep
+!models/.gitkeep
+!outputs/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.env
